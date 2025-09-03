@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="title-bar">
+            <div class="left">
+                <div class="calc-icon"></div>
+                <span class="title-text">Calculator</span>
+            </div>
+            <div class="window-controls">
+                <button class="control-btn">—</button>
+                <button class="control-btn">□</button>
+                <button class="control-btn close-btn">×</button>
+            </div>
+        </div>
+
+        <div class="display-section">
+            <div class="display">
+                <div class="expression" id="expression"></div>
+                <div class="result" id="result">0</div>
+            </div>
+        </div>
+
+        <div class="buttons-section">
+            <div class="memory-row">
+                <button class="memory-btn">MC</button>
+                <button class="memory-btn">MR</button>
+                <button class="memory-btn">M+</button>
+                <button class="memory-btn">M-</button>
+                <button class="memory-btn">MS</button>
+                <button class="memory-btn">M▾</button>
+            </div>
+
+            <div class="button-grid">
+                <button class="function-btn" onclick="inputPercent()">%</button>
+                <button class="clear-btn" onclick="clearEntry()">CE</button>
+                <button class="clear-btn" onclick="clearAll()">C</button>
+                <button class="function-btn" onclick="backspace()">⌫</button>
+
+                <button class="function-btn" onclick="inputFunction('1/')">¹⁄ₓ</button>
+                <button class="function-btn" onclick="inputFunction('sqr')">x²</button>
+                <button class="function-btn" onclick="inputFunction('sqrt')">²√x</button>
+                <button class="operator-btn" onclick="inputOperator('/')">÷</button>
+
+                <button class="number-btn" onclick="inputNumber('7')">7</button>
+                <button class="number-btn" onclick="inputNumber('8')">8</button>
+                <button class="number-btn" onclick="inputNumber('9')">9</button>
+                <button class="operator-btn" onclick="inputOperator('*')">×</button>
+
+                <button class="number-btn" onclick="inputNumber('4')">4</button>
+                <button class="number-btn" onclick="inputNumber('5')">5</button>
+                <button class="number-btn" onclick="inputNumber('6')">6</button>
+                <button class="operator-btn" onclick="inputOperator('-')">−</button>
+
+                <button class="number-btn" onclick="inputNumber('1')">1</button>
+                <button class="number-btn" onclick="inputNumber('2')">2</button>
+                <button class="number-btn" onclick="inputNumber('3')">3</button>
+                <button class="operator-btn" onclick="inputOperator('+')">+</button>
+
+                <button class="function-btn" onclick="toggleSign()">+/−</button>
+                <button class="number-btn" onclick="inputNumber('0')">0</button>
+                <button class="number-btn" onclick="inputDecimal()">.</button>
+                <button class="equals-btn" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
